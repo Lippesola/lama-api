@@ -14,7 +14,7 @@ services:
     restart: unless-stopped
 
   db:
-    image: mariadb:11.8@sha256:3027babb60ead4a511daf9d219c9fbe0501aea5c3ced5d690d7e0c189cee14a5
+    image: mariadb:11.8@sha256:2b25eed044d8a905fc485627cd479a424b44561ae5f5a39b63cc3e89edbb20d8
     environment:
       MARIADB_ROOT_PASSWORD: root
       MARIADB_DATABASE: lama
